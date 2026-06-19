@@ -1,0 +1,46 @@
+.auth__card {
+    width: 100%;
+    max-width: 500px;
+}
+
+.settings__form, .profile__form, .auth__form {
+    margin-top: var(--space-md);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.settings__form .input, .auth__form .input {
+    width: 100%;
+}
+
+.auth__footer, .auth__default {
+    text-align: center;
+    margin-top: var(--space-md);
+}
+
+.auth__footer a {
+    color: var(--color-success-text);
+    font-weight: 600;
+}
+
+.profile-row span {
+    margin-right: var(--space-md);
+}
+
+.info__title {
+    margin-bottom: var(--space-md);
+}
+
+.review-text {
+    max-width: 600px;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.org-link {
+    display: block;
+    word-break: break-all;
+    white-space: normal;
+    color: var(--color-text-secondary);
+}

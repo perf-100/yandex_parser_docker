@@ -1,0 +1,6 @@
+@import "./fonts.css";
+@import "./variables.css";
+@import "./components/header.css";
+@import "./components/ui.css";
+@import "./components/buttons.css";
+@import "./main.css";

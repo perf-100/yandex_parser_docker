@@ -1,0 +1,100 @@
+.btn {
+    height: var(--button-height);
+    line-height: var(--button-height);
+    text-align: center;
+    padding: 0 var(--space-lg);
+    font-weight: 700;
+    border-radius: var(--radius-md);
+    font-family: 'MullerNext';
+    cursor: pointer;
+    border: none;
+    background: var(--color-primary);
+    color: var(--color-surface);
+    font-size: var(--size-xs);
+}
+
+.btn_full {
+    width: 100%;
+}
+
+.btn_light {
+    background: transparent;
+    border: 1px solid var(--color-border);
+    color: var(--color-surface);
+}
+
+.btn_light_dark {
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+    color: var(--color-primary);
+}
+
+.input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-family: 'MullerNext';
+    background: none;
+    width: 430px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    padding: var(--space-md);
+    color: var(--color-text);
+}
+
+.search {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    padding: 0 0;
+}
+
+.search input {
+    border: none;
+    outline: none;
+    background: none;
+    padding-left: 0;
+    width: 390px;
+}
+.search i {
+    color: var(--color-primary);
+    margin: 0 12px;
+}
+
+.badge {
+    font-size: var(--size-xs);
+    padding: 8px 14px;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    background: var(--color-sidebar);
+    color: var(--color-text-secondary);
+    text-align: center;
+}
+
+.tabs {
+    display: flex;
+    gap: var(--space-xl);
+    border-bottom: 1px solid var(--color-border);
+    font-size: var(--size-xs);
+    overflow-x: auto;
+}
+
+.tabs button {
+    border: none;
+    background: none;
+    font-family: 'MullerNext';
+    color: var(--color-primary);
+    cursor: pointer;
+    padding: 0 var(--space-md) 18px var(--space-md);
+}
+
+.tabs button.active {
+    color: var(--color-text);
+    border-bottom: 2px solid var(--color-primary);
+    font-weight: 700;
+}

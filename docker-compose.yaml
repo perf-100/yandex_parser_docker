@@ -47,7 +47,7 @@ services:
       - ./src:/var/www/yandex_parser
     depends_on:
       - mysql
-    command: php artisan queue:work --verbose --tries=3 --timeout=90
+    command: php artisan queue:work --verbose --tries=3 --timeout=360
     restart: unless-stopped
 
   reverb:
@@ -61,17 +61,6 @@ services:
     command: php artisan reverb:start --host=0.0.0.0 --port=6001 --debug
     ports:
       - "6001:6001"
-    restart: unless-stopped
-  
-  scheduler:
-    build:
-      context: dockerfiles
-      dockerfile: php.Dockerfile
-    volumes:
-      - ./src:/var/www/yandex_parser
-    depends_on:
-      - mysql
-    command: sh -c "while true; do php artisan schedule:run --verbose --no-interaction; sleep 60; done"
     restart: unless-stopped
 
   node:
